@@ -60,7 +60,7 @@ A personalized "My Details" area where users can track their medical history, pr
 
 -----
 
-## API Endpoints (Quick Reference)
+## API Endpoints 
 
 | Method | Endpoint | Description |
 | :--- | :--- | :--- |
